@@ -140,7 +140,7 @@ const App = () => {
         >
           Prev
         </button>
-        <h4>Page {index}</h4>
+        <h4>Page Number: {index}</h4>
         <button
           className='bg-amber-400 text-sm cursor-pointer active:scale-95 text-black rounded px-4 py-2 font-semibold'
           onClick={() => {
